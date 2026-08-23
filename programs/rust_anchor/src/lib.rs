@@ -2,7 +2,7 @@ use anchor_lang::prelude::*;
 
 // This is your program's public key and it will update
 // automatically when you build the project.
-declare_id!("7sNgMbGfrzDS1m1nKWzBnP6cxDEDXBihkwG6WHGsnFFu");
+declare_id!("6UEz4taQhu63q8gTR6uTjFdBfeMkGdjwNErMv69VGUoT");
 
 #[program]
 mod hello_anchor {
